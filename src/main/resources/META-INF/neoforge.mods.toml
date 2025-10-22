@@ -1,0 +1,22 @@
+license="MIT"
+
+[[mods]]
+modId="fennecfoxmod"
+version="1.0"
+displayName="Fennec Fox Mod"
+authors="AJB and chatGPT"
+description='''Adds a tameable desert fox to Minecraft.'''
+
+[[dependencies.fennecfoxmod]]
+modId="neoforge"
+type="required"
+versionRange="[20.3.0,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.fennecfoxmod]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.5,1.22)"
+ordering="NONE"
+side="BOTH"
